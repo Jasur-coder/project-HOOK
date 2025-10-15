@@ -1,0 +1,5 @@
+const INCREMENT = 'INCEMENT';
+const DECREMENT = 'DECREMENT';
+const RESET = 'RESET';
+
+export { INCREMENT, DECREMENT, RESET }
